@@ -1,0 +1,39 @@
+/* estilo del titulo */
+#titulo {
+    text-align: center;
+    color: #20317e;
+    margin-bottom: 20px;
+}
+
+/* estilo del enunciado */
+#enunciado {
+    background-color: #dfdfdf;
+    padding: 10px;
+    margin-bottom: 20px;
+    border-radius: 4px;
+}
+
+/* contenedor en forma de grid */
+#contenedor {
+    display: grid;
+    grid-template-columns: repeat(auto-fill, minmax(160px, 1fr));
+    gap: 20px;
+    padding: 10px;
+}
+
+/* tarjeta individual */
+.tarjeta {
+    background-color: lightyellow;
+    border: 1px solid #d6d6d6;
+    border-radius: 6px;
+    padding: 10px;
+    text-align: center;
+    width: 150px;
+    margin: auto;
+}
+
+/* imagen del pokemon */
+.tarjeta img {
+    width: 100px;
+    margin-bottom: 10px;
+}
