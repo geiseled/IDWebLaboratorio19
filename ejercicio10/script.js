@@ -1,5 +1,5 @@
 // Autor: Pacheco Medina Geisel Reymar
-// Ejercicio 10: mostrar los pokemons del 1 al 10 en tarjetas organizadas
+// Ejercicio 10: mostrar los pokemons del 1 al 10 en tarjetas div
 
 document.addEventListener("DOMContentLoaded", () => {
 
@@ -12,10 +12,10 @@ document.addEventListener("DOMContentLoaded", () => {
             .then(res => res.json());
     }
 
-    // carga de los pokemons del 1 al 10
+    // carga de los pokemon del 1 al 10
     async function cargarListado() {
 
-        for (let i = 1; i <= 10; i++) { // pedir 10 pokemons
+        for (let i = 1; i <= 10; i++) { // pedir 10 pokemon con un for
             const data = await cargarPokemon(i);
             listaPokemons.push(data); // guardar en la lista
         }

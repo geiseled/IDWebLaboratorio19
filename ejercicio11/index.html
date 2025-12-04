@@ -1,0 +1,31 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Laboratorio 19 - Ejercicio 11</title>
+    <link rel="stylesheet" href="styles.css">
+    <script defer src="script.js"></script>
+</head>
+<body>
+    <h1 id="titulo">Ejercicio 11</h1>
+    <div id="enunciado">
+        Crear un programa donde el usuario escriba el nombre o ID de un Pokemon en un input,
+        y el sistema muestre:
+        <ul>
+            <li>Nombre</li>
+            <li>Imagen</li>
+            <li>Tipos (fire, water, grass, electric, etc.)</li>
+        </ul>
+        Ejemplo: Charizard → tipos: fire, flying
+        <br><br>
+        Tip: los tipos vienen en data.types[0].type.name.  
+        Un Pokemon puede tener 1 o 2 tipos.
+    </div>
+
+    <input type="text" id="inputPokemon" placeholder="Ingrese nombre o ID">
+    <button id="btnBuscar">Buscar Pokemon</button>
+
+    <div id="resultado"></div>
+</body>
+</html>
