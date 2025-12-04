@@ -1,0 +1,53 @@
+/* estilo del titulo y enunciado */
+#titulo {
+    text-align: center;
+    color: #20317e;
+    margin-bottom: 20px;
+}
+
+#enunciado {
+    background-color: #dfdfdf;
+    padding: 10px;
+    margin-bottom: 20px;
+    border-radius: 4px;
+}
+
+/* contenedor grid para 3 tarjetas */
+#contenedor {
+    display: grid;
+    grid-template-columns: repeat(3, 1fr);
+    gap: 15px;
+    width: 90%;
+    margin: auto;
+}
+
+/* tarjeta individual */
+.poke-card {
+    background-color: lightyellow;
+    border: 1px solid #c9c9c9;
+    border-radius: 8px;
+    padding: 12px;
+    text-align: center;
+}
+
+/* botones de navegacion */
+#nav {
+    text-align: center;
+    margin-top: 20px;
+}
+
+#btnAnterior, #btnSiguiente {
+    background-color: #4a76d1;
+    color: white;
+    border: none;
+    padding: 10px 18px;
+    border-radius: 4px;
+    cursor: pointer;
+    font-size: 15px;
+    margin: 0 10px;
+}
+
+#btnAnterior:hover,
+#btnSiguiente:hover {
+    background-color: slateblue;
+}
